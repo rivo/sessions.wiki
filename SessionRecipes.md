@@ -1,5 +1,3 @@
-# Session Recipes
-
 While the `sessions` library is much more than just sessions, you can use it to manage simple browser sessions. For more advanced session involving user accounts, refer to [User Recipes](userrecipes.md).
 
 The following code snippets are typically placed at the beginning of a [handler function](https://golang.org/pkg/net/http/#HandlerFunc) for a HTTP(S) server, before any content is returned to the browser. These handler functions receive the two arguments `response` and `request`:
