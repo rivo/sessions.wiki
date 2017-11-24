@@ -1,4 +1,4 @@
-While this package provides basic session handling (see [session recipes](sessionrecipes.md)), its main strength is in providing authentication functions for the users of your system. The following code snippets illustrate how you may use the package for this purpose.
+While this package provides basic session handling (see [[session recipes|SessionRecipes]]), its main strength is in providing authentication functions for the users of your system. The following code snippets illustrate how you may use the package for this purpose.
 
 ## An Example User Type
 
