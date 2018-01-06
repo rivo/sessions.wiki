@@ -1,4 +1,4 @@
-(See also the [Godoc documentation](https://godoc.org/github.com/rivo/sessions#pkg-variables) for an explanation of these variables.)
+The `sessions` package provides a number of configuration variables which allow you to customize its functionality to your needs. This page provides detailed explanations for these variables as well as examples. See also the [Godoc documentation](https://godoc.org/github.com/rivo/sessions#pkg-variables) for information.
 
 ## Cookies
 
@@ -11,7 +11,7 @@ Refer to the [Golang cookie documentation](https://golang.org/pkg/net/http/#Cook
 Example:
 
 ```go
-NewSessionCookie = func() *http.Cookie {
+sessions.NewSessionCookie = func() *http.Cookie {
 	return &http.Cookie{
 		Expires:  time.Now().Add(10 * 365 * 24 * time.Hour),
 		MaxAge:   10 * 365 * 24 * 60 * 60, // Good for 10 years.
