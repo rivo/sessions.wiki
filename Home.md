@@ -1,3 +1,4 @@
 - [[Session recipes|SessionRecipes]]: Code examples for common situations where sessions are used.
 - [[User recipes|UserRecipes]]: Code examples illustrating how to implement a user-based system.
 - [[Configuration parameters|Configuration]]: Explanation of the package's configuration variables.
+- [[Session storage|SessionStorage]]: How to connect this package to your own session database.
